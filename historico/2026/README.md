@@ -1,5 +1,9 @@
 # Histórico 2026 - Peña Matagatos
 
+## Cuentas pendientes
+
+- La peña debe **22 € a Raúl** por una botella de gas de San Martín, que cambió al agotarse la botella de la peña. Tenerlo presente si finalmente no se hace derrama; está pendiente de reembolso y no se incluye en los totales de las fiestas 2026.
+
 ## Receta de la caldereta
 
 ### Ingredientes

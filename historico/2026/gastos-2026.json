@@ -29,6 +29,15 @@
     { "concepto": "Cuotas fiestas 2026 cobradas, sin Álvaro", "importe": 1860.00, "estado": "cobrado" }
   ],
   "pendiente_cobro": 0.00,
+  "pendientes_de_pago": [
+    {
+      "acreedor": "Raúl",
+      "importe": 22.00,
+      "concepto": "Botella de gas de San Martín; la cambió al agotarse la botella de la peña.",
+      "estado": "pendiente",
+      "nota": "Tener en cuenta si finalmente no se hace derrama. Pendiente de reembolso; no incluida en los totales de las fiestas 2026."
+    }
+  ],
   "aportaciones_realizadas": [
     { "persona": "Laura", "importe": 30.00, "concepto": "Aportación monetaria al bote 2026", "estado": "cobrada y utilizada en compras de 2026" }
   ],
@@ -62,7 +71,7 @@
   "extras_fuera_del_bote": {
     "descripcion": "Derramas generales que pagan los 30 miembros oficiales, vayan o no a fiestas; no salen del bote de fiestas ni de las cuotas.",
     "lineas": [
-      { "concepto": "Altavoces y montaje (tickets-altavoces.json)", "importe": 207.38 },
+      { "concepto": "Altavoces y montaje (tickets-altavoces.json)", "importe": 207.38 }
     ],
     "total": 207.38,
     "reparto_por_integrante": 6.91
